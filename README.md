@@ -71,9 +71,6 @@ The project uses two datasets:
 | `movies.csv`  | Contains movie information such as title, overview, genres, and other details. |
 | `credits.csv` | Contains cast and crew information for movies.                                 |
 
-## 📸 Application Preview
-
-
 
 ## 🚀 Future Improvements
 
