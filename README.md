@@ -1,8 +1,6 @@
-# AI_based_movie_recommendation_system
-
 # 🎬 AI-Based Movie Recommendation System
 
-\<p align="center">   A simple and interactive movie recommendation system that helps users discover movies similar to their favourites. \</p>
+A simple and interactive movie recommendation system that helps users discover movies similar to their favourites.
 
 ---
 
